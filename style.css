@@ -1,0 +1,106 @@
+/* Import Space Grotesk & Plus Jakarta Sans */
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600&family=Space+Grotesk:wght@600;700&display=swap');
+
+:root {
+    --space-black: #070312;
+    --nebula-purple: #7c3aed;
+    --nebula-hover: #6d28d9;
+    --starlight-cyan: #38bdf8;
+    --card-glass: rgba(18, 12, 38, 0.78);
+}
+
+/* Deep Space Background with Subtle CSS Starfield */
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background-color: var(--space-black);
+    background-image:
+        radial-gradient(1.5px 1.5px at 20px 30px, #ffffff, transparent),
+        radial-gradient(1px 1px at 90px 70px, #c4b5fd, transparent),
+        radial-gradient(1.5px 1.5px at 160px 120px, #38bdf8, transparent),
+        radial-gradient(1px 1px at 230px 40px, #ffffff, transparent),
+        radial-gradient(1.5px 1.5px at 290px 160px, #e9d5ff, transparent);
+    background-size: 320px 200px;
+    color: #f8fafc;
+}
+
+h1, h5, .navbar-brand {
+    font-family: 'Space Grotesk', sans-serif;
+}
+
+/* Navbar & Sticky Footer */
+.navbar, footer {
+    background-color: rgba(7, 3, 18, 0.92) !important;
+    border-bottom: 1px solid rgba(139, 92, 246, 0.2);
+}
+
+footer {
+    border-bottom: none;
+    border-top: 1px solid rgba(139, 92, 246, 0.2);
+    color: #94a3b8;
+    font-size: 0.9rem;
+}
+
+.navbar-brand {
+    font-weight: 700;
+    letter-spacing: 3px;
+    color: #e9d5ff !important;
+    text-shadow: 0 0 12px rgba(167, 139, 250, 0.7);
+}
+
+/* Galaxy / Nebula Hero */
+.hero-nebula {
+    background:
+        radial-gradient(ellipse at top, rgba(124, 58, 237, 0.45) 0%, rgba(56, 189, 248, 0.15) 45%, transparent 75%);
+    border-bottom: 1px solid rgba(139, 92, 246, 0.25) !important;
+}
+
+.cosmic-badge {
+    background-color: rgba(124, 58, 237, 0.25);
+    border: 1px solid rgba(167, 139, 250, 0.5);
+    color: #ddd6fe;
+    letter-spacing: 1.5px;
+    padding: 0.5rem 1rem;
+}
+
+.hero-nebula .lead {
+    color: #cbd5e1;
+}
+
+/* Glowing Nebula Button */
+.btn-primary {
+    background: linear-gradient(135deg, var(--nebula-purple), #4f46e5);
+    border: 1px solid rgba(196, 181, 253, 0.4);
+    border-radius: 50px;
+    padding: 0.65rem 1.85rem;
+    font-weight: 600;
+    box-shadow: 0 0 20px rgba(124, 58, 237, 0.45);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-primary:hover {
+    background: linear-gradient(135deg, var(--nebula-hover), #4338ca);
+    transform: translateY(-2px);
+    box-shadow: 0 0 28px rgba(56, 189, 248, 0.6);
+}
+
+/* Frosted Space Cards & Hover Effect */
+.card {
+    background-color: var(--card-glass);
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(139, 92, 246, 0.25);
+    border-radius: 16px;
+    color: #e2e8f0;
+    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.card-title {
+    color: var(--starlight-cyan);
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    border-color: var(--starlight-cyan);
+    box-shadow: 0 12px 28px rgba(56, 189, 248, 0.2), 0 0 15px rgba(124, 58, 237, 0.25);
+}
