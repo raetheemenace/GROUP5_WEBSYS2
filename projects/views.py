@@ -16,3 +16,7 @@ def about(request):
         "It keeps your projects organized in one place so your team can move "
         "from idea to launch without the extra hassle.</p>"
     )
+
+
+def detail(request, item_id):
+    return HttpResponse(f"<h1>Item number {item_id}</h1><p>This is the page for project #{item_id} in ASTRYX.</p>")
