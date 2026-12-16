@@ -7,3 +7,12 @@ def home(request):
         "<p>Navigate the Cosmos. ASTRYX is an all-in-one platform that helps you "
         "plan, build, and launch your projects at stellar speed.</p>"
     )
+
+
+def about(request):
+    return HttpResponse(
+        "<h1>About ASTRYX</h1>"
+        "<p>ASTRYX is a project workspace made by Group 5 for CIT 511. "
+        "It keeps your projects organized in one place so your team can move "
+        "from idea to launch without the extra hassle.</p>"
+    )
