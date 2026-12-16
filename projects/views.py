@@ -1,4 +1,4 @@
-from django.http import HttpResponse
+from django.http import HttpResponse, Http404
 
 
 def home(request):
@@ -19,4 +19,6 @@ def about(request):
 
 
 def detail(request, item_id):
+    if item_id > 100:
+        raise Http404("Project number " + str(item_id) + " does not exist. We only have up to 100 for now.")
     return HttpResponse(f"<h1>Item number {item_id}</h1><p>This is the page for project #{item_id} in ASTRYX.</p>")
